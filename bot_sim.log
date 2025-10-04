@@ -1,0 +1,80 @@
+2025-10-04 13:16:08,832 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-04 13:16:08,832 - [33mPress CTRL+C to quit[0m
+2025-10-04 13:20:07,610 - ENTRY long LTCUSDT 0.5 @ 100.0 | Trail: 3.6
+2025-10-04 13:20:07,611 - 127.0.0.1 - - [04/Oct/2025 13:20:07] "POST /webhook HTTP/1.1" 200 -
+2025-10-04 13:22:12,662 - PARTIAL CLOSE long LTCUSDT 0.25 | Remaining: 0.25
+2025-10-04 13:22:12,663 - 127.0.0.1 - - [04/Oct/2025 13:22:12] "POST /webhook HTTP/1.1" 200 -
+2025-10-04 13:22:28,516 - Exception on /webhook [POST]
+Traceback (most recent call last):
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kbece\LTC_Bot\bot_sim.py", line 17, in webhook
+    qty = float(data["qty"])
+                ~~~~^^^^^^^
+KeyError: 'qty'
+2025-10-04 13:22:28,544 - 127.0.0.1 - - [04/Oct/2025 13:22:28] "[35m[1mPOST /webhook HTTP/1.1[0m" 500 -
+2025-10-04 13:34:59,679 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-04 13:34:59,679 - [33mPress CTRL+C to quit[0m
+2025-10-04 13:36:45,926 - ENTRY long LTCUSDT 0.5 @ 100.0 | Trail: 3.6
+2025-10-04 13:36:45,926 - 127.0.0.1 - - [04/Oct/2025 13:36:45] "POST /webhook HTTP/1.1" 200 -
+2025-10-04 13:37:15,781 - PARTIAL CLOSE long LTCUSDT 0.25 | Remaining: 0.25
+2025-10-04 13:37:15,781 - 127.0.0.1 - - [04/Oct/2025 13:37:15] "POST /webhook HTTP/1.1" 200 -
+2025-10-04 13:37:25,276 - Exception on /webhook [POST]
+Traceback (most recent call last):
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kbece\LTC_Bot\bot_sim.py", line 17, in webhook
+    qty = float(data["qty"])
+                ~~~~^^^^^^^
+KeyError: 'qty'
+2025-10-04 13:37:25,278 - 127.0.0.1 - - [04/Oct/2025 13:37:25] "[35m[1mPOST /webhook HTTP/1.1[0m" 500 -
+2025-10-04 13:43:31,479 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-04 13:43:31,480 - [33mPress CTRL+C to quit[0m
+2025-10-04 13:56:27,667 - ENTRY long LTCUSDT 0.5 @ 100.0 | Trail: 3.6
+2025-10-04 13:56:27,668 - 127.0.0.1 - - [04/Oct/2025 13:56:27] "POST /webhook HTTP/1.1" 200 -
+2025-10-04 13:57:07,756 - PARTIAL CLOSE long LTCUSDT 0.25 | Remaining: 0.25
+2025-10-04 13:57:07,757 - 127.0.0.1 - - [04/Oct/2025 13:57:07] "POST /webhook HTTP/1.1" 200 -
+2025-10-04 13:57:18,717 - Exception on /webhook [POST]
+Traceback (most recent call last):
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Kbece\LTC_Bot\bot-env\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kbece\LTC_Bot\bot_sim.py", line 17, in webhook
+    qty = float(data["qty"])
+                ~~~~^^^^^^^
+KeyError: 'qty'
+2025-10-04 13:57:18,738 - 127.0.0.1 - - [04/Oct/2025 13:57:18] "[35m[1mPOST /webhook HTTP/1.1[0m" 500 -
+2025-10-04 14:02:21,084 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-04 14:02:21,084 - [33mPress CTRL+C to quit[0m
+2025-10-04 14:03:16,073 - ENTRY long LTCUSDT 0.5 @ 100.0 | Trail: 3.6
+2025-10-04 14:03:16,073 - 127.0.0.1 - - [04/Oct/2025 14:03:16] "POST /webhook HTTP/1.1" 200 -
+2025-10-04 14:03:26,093 - PARTIAL CLOSE long LTCUSDT 0.25 | Remaining: 0.25
+2025-10-04 14:03:26,094 - 127.0.0.1 - - [04/Oct/2025 14:03:26] "POST /webhook HTTP/1.1" 200 -
+2025-10-04 14:03:41,766 - EXIT long LTCUSDT 0.25 @ 105.0
+2025-10-04 14:03:41,766 - 127.0.0.1 - - [04/Oct/2025 14:03:41] "POST /webhook HTTP/1.1" 200 -
+2025-10-04 14:04:01,538 - EXIT called for LTCUSDT but no open position found
+2025-10-04 14:04:01,538 - 127.0.0.1 - - [04/Oct/2025 14:04:01] "POST /webhook HTTP/1.1" 200 -
